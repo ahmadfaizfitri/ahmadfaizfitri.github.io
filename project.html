@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#F0F0F0">
+  <meta name="description" content="Featured project case study: designing and deploying Faiz Fitri's portfolio.">
+  <title>Featured Project — Faiz Fitri</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="asset/css/style.css">
+  <script src="asset/javascript/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="top">
+    <a class="wordmark" href="index.html" aria-label="Faiz Fitri, home">FAIZ FITRI</a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="menu-toggle-label">Menu</span>
+      <span class="menu-icon" aria-hidden="true"><i></i><i></i></span>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About &amp; Contact</a>
+      <a href="academic.html">Academic</a>
+      <a href="qualities.html">Qualities</a>
+      <a href="work.html">Work</a>
+      <a href="project.html" aria-current="page">Featured</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="subpage-header page-grid" aria-labelledby="project-page-title">
+      <p class="section-label"><span>5</span> / Featured Project</p>
+      <div class="subpage-intro">
+        <p class="eyebrow"><span class="eyebrow-line"></span> Case study</p>
+        <h1 id="project-page-title">Personal portfolio website.</h1>
+        <p class="subpage-lead">How this 6-page portfolio was structured and refined around clarity, accessibility, and visual consistency.</p>
+      </div>
+    </section>
+
+    <section class="subpage-section page-grid section-rule" aria-labelledby="decisions-title">
+      <p class="section-label"><span>5.1</span> / Design Choices</p>
+      <div>
+        <div class="section-heading">
+          <h2 id="decisions-title">Design &amp; build<br>decisions.</h2>
+          <p>Key usability and visual refinements made across iterations.</p>
+        </div>
+        <div class="detail-grid">
+          <article class="detail-card">
+            <div class="card-meta-row"><span>Colour System</span><span>Visual Hierarchy</span></div>
+            <h3>Light Gray &amp; Sage Green</h3>
+            <p>Used a calm `#F0F0F0` canvas with `#b6d4b7` foreground cards, soft light borders, subtle shadows, and `#356847` hover states for clear interactive feedback.</p>
+          </article>
+          <article class="detail-card">
+            <div class="card-meta-row"><span>Typography</span><span>Readability</span></div>
+            <h3>Standardized Inter Font</h3>
+            <p>Unified headings, cards, timeline entries, and body copy under `Inter` so information scans cleanly across desktop and mobile viewports.</p>
+          </article>
+          <article class="detail-card">
+            <div class="card-meta-row"><span>Navigation</span><span>HCI Structure</span></div>
+            <h3>6 Focused Pages</h3>
+            <p>Organized personal details, academic history, personal qualities, work, and this case study into dedicated pages with active state indicators and floating back-to-top access.</p>
+          </article>
+          <article class="detail-card">
+            <div class="card-meta-row"><span>Hosting</span><span>Automation</span></div>
+            <h3>GitHub Pages Workflow</h3>
+            <p>Connected the project to GitHub with an automated Actions workflow (`deploy.yml`) to keep the live site synchronized on every push.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="subpage-section page-grid section-rule" aria-labelledby="next-title">
+      <p class="section-label"><span>5.2</span> / Next Chapter</p>
+      <div>
+        <h2 id="next-title">More to come.</h2>
+        <div class="work-placeholder">
+          <p>This space is ready for future project write-ups, new experiences, and the next parts of my journey.</p>
+          <span class="work-arrow" aria-hidden="true">↗</span>
+        </div>
+      </div>
+    </section>
+
+    <nav class="page-pagination page-grid" aria-label="Page navigation">
+      <div class="page-pagination-inner">
+        <a class="page-nav-pill" href="work.html"><span aria-hidden="true">←</span> Work Produced</a>
+        <a class="page-nav-pill page-nav-pill--next" href="index.html">Back to Home <span aria-hidden="true">→</span></a>
+      </div>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <a class="wordmark" href="index.html">FAIZ FITRI</a>
+    <p>&copy; <span id="current-year">2026</span> Faiz Fitri</p>
+  </footer>
+  <a class="back-to-top" href="#top" aria-label="Back to top">Back to top ↑</a>
+</body>
+</html>
