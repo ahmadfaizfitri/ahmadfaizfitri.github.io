@@ -39,13 +39,83 @@ const getSavedTheme = () => {
 
 applyTheme(getSavedTheme());
 
-if (themeToggle) {
-  themeToggle.addEventListener("click", () => {
-    const nextTheme = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+const runThemeTransition = (nextTheme) => {
+  const saveAndApply = () => {
     try {
       localStorage.setItem("theme", nextTheme);
     } catch {}
     applyTheme(nextTheme);
+  };
+
+  if (prefersReducedMotion || !themeToggle) {
+    saveAndApply();
+    return;
+  }
+
+  const rect = themeToggle.getBoundingClientRect();
+  const x = rect.left + rect.width / 2;
+  const y = rect.top + rect.height / 2;
+  const viewportW = Math.max(window.innerWidth, document.documentElement.clientWidth);
+  const viewportH = Math.max(window.innerHeight, document.documentElement.clientHeight);
+  const endRadius = Math.hypot(
+    Math.max(x, viewportW - x),
+    Math.max(y, viewportH - y)
+  ) * 1.15;
+
+  if (typeof document.startViewTransition === "function") {
+    const transition = document.startViewTransition(() => {
+      document.documentElement.classList.add("theme-transitioning");
+      saveAndApply();
+    });
+    transition.ready
+      .then(() => {
+        document.documentElement.animate(
+          {
+            clipPath: [
+              `circle(0px at ${x}px ${y}px)`,
+              `circle(${endRadius}px at ${x}px ${y}px)`,
+            ],
+          },
+          {
+            duration: 500,
+            easing: "cubic-bezier(0.22, 1, 0.36, 1)",
+            pseudoElement: "::view-transition-new(root)",
+          }
+        );
+      })
+      .catch(() => {});
+    transition.finished
+      .finally(() => {
+        document.documentElement.classList.remove("theme-transitioning");
+      })
+      .catch(() => {});
+    return;
+  }
+
+  const ripple = document.createElement("span");
+  ripple.className = "theme-ripple";
+  ripple.setAttribute("aria-hidden", "true");
+  ripple.style.left = `${x}px`;
+  ripple.style.top = `${y}px`;
+  ripple.style.width = `${endRadius * 2}px`;
+  ripple.style.height = `${endRadius * 2}px`;
+  ripple.style.background = nextTheme === "dark" ? "#121212" : "#F0F0F0";
+  document.body.appendChild(ripple);
+
+  requestAnimationFrame(() => {
+    ripple.classList.add("is-expanding");
+  });
+
+  window.setTimeout(saveAndApply, 180);
+  window.setTimeout(() => {
+    ripple.remove();
+  }, 560);
+};
+
+if (themeToggle) {
+  themeToggle.addEventListener("click", () => {
+    const nextTheme = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+    runThemeTransition(nextTheme);
   });
 }
 
