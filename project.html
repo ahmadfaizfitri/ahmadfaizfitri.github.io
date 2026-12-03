@@ -4,11 +4,16 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#F0F0F0">
-  <meta name="description" content="Featured project case study: designing and deploying Faiz Fitri's portfolio.">
-  <title>Featured Project — Faiz Fitri</title>
+  <script>try{if(localStorage.getItem("theme")==="dark")document.documentElement.dataset.theme="dark";}catch(e){}</script>
+  <meta name="description" content="Featured project: Faiz Fitri's Student Research Assistant experience in Bengkel dan Cabaran Inspirasi Inovasi Pintar.">
+  <title>Featured Project | Faiz Fitri</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" sizes="16x16" href="asset/image/web/icons8-dressed-fish-windows-11-filled-16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="asset/image/web/icons8-dressed-fish-windows-11-filled-32.png">
+  <link rel="icon" type="image/png" sizes="96x96" href="asset/image/web/icons8-dressed-fish-windows-11-filled-96.png">
+  <link rel="apple-touch-icon" sizes="96x96" href="asset/image/web/icons8-dressed-fish-windows-11-filled-96.png">
   <link rel="stylesheet" href="asset/css/style.css">
   <script src="asset/javascript/main.js" defer></script>
 </head>
@@ -22,51 +27,66 @@
     </button>
     <nav class="site-nav" id="site-nav" aria-label="Main navigation">
       <a href="index.html">Home</a>
-      <a href="about.html">About &amp; Contact</a>
+      <a href="about.html">Contact</a>
       <a href="academic.html">Academic</a>
       <a href="qualities.html">Qualities</a>
       <a href="work.html">Work</a>
       <a href="project.html" aria-current="page">Featured</a>
+      <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Switch to dark mode">
+        <svg class="theme-icon theme-icon--moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        <svg class="theme-icon theme-icon--sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+        <span class="theme-toggle-label">Dark</span>
+      </button>
     </nav>
   </header>
 
   <main id="main">
     <section class="subpage-header page-grid" aria-labelledby="project-page-title">
-      <p class="section-label"><span>5</span> / Featured Project</p>
+      <p class="section-label"><span>5</span> &gt; Featured Project</p>
       <div class="subpage-intro">
-        <p class="eyebrow"><span class="eyebrow-line"></span> Case study</p>
-        <h1 id="project-page-title">Personal portfolio website.</h1>
-        <p class="subpage-lead">How this 6-page portfolio was structured and refined around clarity, accessibility, and visual consistency.</p>
+        <h1 id="project-page-title">Bengkel dan Cabaran Inspirasi Inovasi Pintar.</h1>
+        <p class="subpage-lead">Serving as a Student Research Assistant to teach and facilitate primary and secondary school students with Micro:bit and Arduino microcontrollers.</p>
       </div>
     </section>
 
-    <section class="subpage-section page-grid section-rule" aria-labelledby="decisions-title">
-      <p class="section-label"><span>5.1</span> / Design Choices</p>
+    <section class="subpage-section page-grid section-rule" aria-labelledby="sra-stages-title">
+      <p class="section-label"><span>5.1</span> &gt; Involvement</p>
       <div>
         <div class="section-heading">
-          <h2 id="decisions-title">Design &amp; build<br>decisions.</h2>
-          <p>Key usability and visual refinements made across iterations.</p>
+          <h2 id="sra-stages-title">Teaching &amp;<br>facilitation.</h2>
+          <p>Hands-on microcontroller workshops and innovation challenge mentoring.</p>
         </div>
-        <div class="detail-grid">
+        <div class="detail-grid detail-grid--vertical">
           <article class="detail-card">
-            <div class="card-meta-row"><span>Colour System</span><span>Visual Hierarchy</span></div>
-            <h3>Light Gray &amp; Sage Green</h3>
-            <p>Used a calm `#F0F0F0` canvas with `#b6d4b7` foreground cards, soft light borders, subtle shadows, and `#356847` hover states for clear interactive feedback.</p>
-          </article>
-          <article class="detail-card">
-            <div class="card-meta-row"><span>Typography</span><span>Readability</span></div>
-            <h3>Standardized Inter Font</h3>
-            <p>Unified headings, cards, timeline entries, and body copy under `Inter` so information scans cleanly across desktop and mobile viewports.</p>
-          </article>
-          <article class="detail-card">
-            <div class="card-meta-row"><span>Navigation</span><span>HCI Structure</span></div>
-            <h3>6 Focused Pages</h3>
-            <p>Organized personal details, academic history, personal qualities, work, and this case study into dedicated pages with active state indicators and floating back-to-top access.</p>
-          </article>
-          <article class="detail-card">
-            <div class="card-meta-row"><span>Hosting</span><span>Automation</span></div>
-            <h3>GitHub Pages Workflow</h3>
-            <p>Connected the project to GitHub with an automated Actions workflow (`deploy.yml`) to keep the live site synchronized on every push.</p>
+            <div class="detail-card-section">
+              <div class="card-meta-row"><span>Student Research Assistant</span></div>
+              <h3>Teaching Micro:bit &amp; Arduino</h3>
+              <p>Guided primary and secondary school students through hands-on lessons on Micro:bit microcontrollers and Arduino IDE setup and programming.</p>
+              <div class="project-gallery">
+                <figure class="project-shot project-shot--photo">
+                  <img src="asset/image/project-icons/SRA%20teaching%202.jpg" alt="Guiding students through Arduino IDE installation and setup" loading="lazy">
+                  <figcaption>Arduino IDE Setup Session</figcaption>
+                </figure>
+                <figure class="project-shot project-shot--photo">
+                  <img src="asset/image/project-icons/SRA%20teaching.jpg" alt="Teaching Arduino microcontrollers to school students" loading="lazy">
+                  <figcaption>Arduino Teaching Session</figcaption>
+                </figure>
+              </div>
+            </div>
+            <div class="detail-card-section">
+              <h3>Challenge Facilitator</h3>
+              <p>Facilitated and mentored participating school teams as they built, refined, and presented their microcontroller prototypes.</p>
+              <div class="project-gallery">
+                <figure class="project-shot project-shot--photo">
+                  <img src="asset/image/project-icons/SRA%20facilitator%201.jpg" alt="Group photo with the facilitated school team and their completed, judged microcontroller project" loading="lazy">
+                  <figcaption>Facilitated Team &amp; Completed Project</figcaption>
+                </figure>
+                <figure class="project-shot project-shot--photo">
+                  <img src="asset/image/project-icons/SRA%20facilitator%202.jpg" alt="Facilitators holding certificates of appreciation at Bengkel Cabaran Inspirasi Inovasi Pintar 2026" loading="lazy">
+                  <figcaption>Challenge Recognition</figcaption>
+                </figure>
+              </div>
+            </div>
           </article>
         </div>
       </div>
@@ -75,7 +95,7 @@
     <nav class="page-pagination page-grid" aria-label="Page navigation">
       <div class="page-pagination-inner">
         <a class="page-nav-pill" href="work.html"><span aria-hidden="true">←</span> Previous: Work Produced</a>
-        <a class="page-nav-pill page-nav-pill--next" href="index.html">Back to Home <span aria-hidden="true">→</span></a>
+        <a class="page-nav-pill page-nav-pill--next" href="index.html">Back to Home <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 14 4 9l5-5"/><path d="M4 9h10.5a5.5 5.5 0 0 1 5.5 5.5a5.5 5.5 0 0 1-5.5 5.5H11"/></svg></a>
       </div>
     </nav>
   </main>

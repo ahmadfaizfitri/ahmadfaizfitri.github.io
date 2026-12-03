@@ -4,11 +4,16 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#F0F0F0">
+  <script>try{if(localStorage.getItem("theme")==="dark")document.documentElement.dataset.theme="dark";}catch(e){}</script>
   <meta name="description" content="Personal qualities, programming languages, and software tools of Faiz Fitri.">
-  <title>Personal Qualities — Faiz Fitri</title>
+  <title>Personal Qualities | Faiz Fitri</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" sizes="16x16" href="asset/image/web/icons8-dressed-fish-windows-11-filled-16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="asset/image/web/icons8-dressed-fish-windows-11-filled-32.png">
+  <link rel="icon" type="image/png" sizes="96x96" href="asset/image/web/icons8-dressed-fish-windows-11-filled-96.png">
+  <link rel="apple-touch-icon" sizes="96x96" href="asset/image/web/icons8-dressed-fish-windows-11-filled-96.png">
   <link rel="stylesheet" href="asset/css/style.css">
   <script src="asset/javascript/main.js" defer></script>
 </head>
@@ -22,26 +27,31 @@
     </button>
     <nav class="site-nav" id="site-nav" aria-label="Main navigation">
       <a href="index.html">Home</a>
-      <a href="about.html">About &amp; Contact</a>
+      <a href="about.html">Contact</a>
       <a href="academic.html">Academic</a>
       <a href="qualities.html" aria-current="page">Qualities</a>
       <a href="work.html">Work</a>
       <a href="project.html">Featured</a>
+      <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Switch to dark mode">
+        <svg class="theme-icon theme-icon--moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        <svg class="theme-icon theme-icon--sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+        <span class="theme-toggle-label">Dark</span>
+      </button>
     </nav>
   </header>
 
   <main id="main">
     <section class="subpage-header page-grid" aria-labelledby="qualities-page-title">
-      <p class="section-label"><span>3</span> / Qualities</p>
+      <p class="section-label"><span>3</span> &gt; Qualities</p>
       <div class="subpage-intro">
-        <p class="eyebrow"><span class="eyebrow-line"></span> How I work</p>
+        <p class="eyebrow">How I work</p>
         <h1 id="qualities-page-title">Personal qualities.</h1>
         <p class="subpage-lead">The habits and values I bring into group assignments, studio critiques, and independent projects.</p>
       </div>
     </section>
 
     <section class="qualities-section page-grid section-rule" aria-labelledby="qualities-title">
-      <p class="section-label"><span>3.1</span> / Core strengths</p>
+      <p class="section-label"><span>3.1</span> &gt; Core strengths</p>
       <div class="qualities-content">
         <h2 id="qualities-title">Better, together.</h2>
         <div class="qualities-grid">
@@ -52,8 +62,8 @@
           </article>
           <article class="quality-card">
             <span class="quality-symbol" aria-hidden="true">↔</span>
-            <h3>Good teamwork</h3>
-            <p>Sharing ideas openly, showing up for one another, and working toward a common goal.</p>
+            <h3>Reliable teammate</h3>
+            <p>Following through on shared responsibilities, supporting others, and working toward a common goal.</p>
           </article>
           <article class="quality-card">
             <span class="quality-symbol" aria-hidden="true">◎</span>
@@ -70,51 +80,88 @@
     </section>
 
     <section class="subpage-section page-grid section-rule" aria-labelledby="tools-title">
-      <p class="section-label"><span>3.2</span> / Languages &amp; Tools</p>
+      <p class="section-label"><span>3.2</span> &gt; Languages &amp; Tools</p>
       <div>
         <div class="section-heading">
           <h2 id="tools-title">Languages &amp;<br>software.</h2>
           <p>Languages, databases, and tools I have hands-on experience using.</p>
         </div>
-        <div class="detail-grid">
-          <article class="detail-card">
-            <div class="card-meta-row"><span>Language</span></div>
-            <h3>C++</h3>
+        <div class="tools-grid">
+          <article class="detail-card tool-card">
+            <div class="tool-card-header">
+              <img class="tool-icon" src="asset/image/icons/C++.png" alt="C++ icon" loading="lazy">
+              <h3>C++</h3>
+            </div>
             <p>Structured programming, problem-solving, and foundational algorithms.</p>
           </article>
-          <article class="detail-card">
-            <div class="card-meta-row"><span>Language</span></div>
-            <h3>Java</h3>
+          <article class="detail-card tool-card">
+            <div class="tool-card-header">
+              <img class="tool-icon" src="asset/image/icons/java.png" alt="Java icon" loading="lazy">
+              <h3>Java</h3>
+            </div>
             <p>Object-oriented programming and application logic.</p>
           </article>
-          <article class="detail-card">
-            <div class="card-meta-row"><span>Language</span></div>
-            <h3>HTML</h3>
+          <article class="detail-card tool-card">
+            <div class="tool-card-header">
+              <img class="tool-icon" src="asset/image/icons/html.png" alt="HTML icon" loading="lazy">
+              <h3>HTML</h3>
+            </div>
             <p>Semantic page structure and accessible web layouts.</p>
           </article>
-          <article class="detail-card">
-            <div class="card-meta-row"><span>Database</span></div>
-            <h3>MySQL</h3>
+          <article class="detail-card tool-card">
+            <div class="tool-card-header">
+              <img class="tool-icon" src="asset/image/icons/css.png" alt="CSS icon" loading="lazy">
+              <h3>CSS</h3>
+            </div>
+            <p>Responsive layouts, visual styling, and clean component design.</p>
+          </article>
+          <article class="detail-card tool-card">
+            <div class="tool-card-header">
+              <img class="tool-icon" src="asset/image/icons/JavaScript-logo.png" alt="JavaScript icon" loading="lazy">
+              <h3>JavaScript</h3>
+            </div>
+            <p>Interactive page behavior, DOM updates, and client-side logic.</p>
+          </article>
+          <article class="detail-card tool-card">
+            <div class="tool-card-header">
+              <img class="tool-icon" src="asset/image/icons/Mysql_logo.png" alt="MySQL icon" loading="lazy">
+              <h3>MySQL</h3>
+            </div>
             <p>Relational database design, tables, and SQL queries.</p>
           </article>
-          <article class="detail-card">
-            <div class="card-meta-row"><span>Software</span></div>
-            <h3>XAMPP</h3>
-            <p>Local Apache and MySQL environment for web development and testing.</p>
+          <article class="detail-card tool-card">
+            <div class="tool-card-header">
+              <img class="tool-icon" src="asset/image/icons/vscode.svg" alt="VS Code icon" loading="lazy">
+              <h3>VS Code</h3>
+            </div>
+            <p>Primary code editor for web development, debugging, and version control.</p>
           </article>
-          <article class="detail-card">
-            <div class="card-meta-row"><span>Software · Language</span></div>
-            <h3>Android Studio (Kotlin)</h3>
+          <article class="detail-card tool-card">
+            <div class="tool-card-header">
+              <img class="tool-icon" src="asset/image/icons/android-studio-icon.webp" alt="Android Studio icon" loading="lazy">
+              <h3>Android Studio</h3>
+            </div>
             <p>Building and testing Android mobile interfaces with Kotlin.</p>
           </article>
-          <article class="detail-card">
-            <div class="card-meta-row"><span>Software</span></div>
-            <h3>Arduino IDE</h3>
+          <article class="detail-card tool-card">
+            <div class="tool-card-header">
+              <img class="tool-icon" src="asset/image/icons/Arduino_IDE_logo.svg.webp" alt="Arduino IDE icon" loading="lazy">
+              <h3>Arduino IDE</h3>
+            </div>
             <p>Writing and uploading microcontroller sketches for hardware prototypes.</p>
           </article>
-          <article class="detail-card">
-            <div class="card-meta-row"><span>Software</span></div>
-            <h3>Cisco Packet Tracer</h3>
+          <article class="detail-card tool-card">
+            <div class="tool-card-header">
+              <img class="tool-icon" src="asset/image/icons/xampp.webp" alt="XAMPP icon" loading="lazy">
+              <h3>XAMPP</h3>
+            </div>
+            <p>Local Apache and MySQL environment for web development and testing.</p>
+          </article>
+          <article class="detail-card tool-card">
+            <div class="tool-card-header">
+              <img class="tool-icon" src="asset/image/icons/Cisco%20packet%20tracer.webp" alt="Cisco Packet Tracer icon" loading="lazy">
+              <h3>Cisco Packet Tracer</h3>
+            </div>
             <p>Simulating network topologies, switching, and basic routing setups.</p>
           </article>
         </div>

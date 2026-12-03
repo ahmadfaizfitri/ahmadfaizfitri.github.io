@@ -4,11 +4,16 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#F0F0F0">
+  <script>try{if(localStorage.getItem("theme")==="dark")document.documentElement.dataset.theme="dark";}catch(e){}</script>
   <meta name="description" content="Work produced and created by Faiz Fitri.">
-  <title>Work Produced — Faiz Fitri</title>
+  <title>Work Produced | Faiz Fitri</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" sizes="16x16" href="asset/image/web/icons8-dressed-fish-windows-11-filled-16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="asset/image/web/icons8-dressed-fish-windows-11-filled-32.png">
+  <link rel="icon" type="image/png" sizes="96x96" href="asset/image/web/icons8-dressed-fish-windows-11-filled-96.png">
+  <link rel="apple-touch-icon" sizes="96x96" href="asset/image/web/icons8-dressed-fish-windows-11-filled-96.png">
   <link rel="stylesheet" href="asset/css/style.css">
   <script src="asset/javascript/main.js" defer></script>
 </head>
@@ -22,67 +27,127 @@
     </button>
     <nav class="site-nav" id="site-nav" aria-label="Main navigation">
       <a href="index.html">Home</a>
-      <a href="about.html">About &amp; Contact</a>
+      <a href="about.html">Contact</a>
       <a href="academic.html">Academic</a>
       <a href="qualities.html">Qualities</a>
       <a href="work.html" aria-current="page">Work</a>
       <a href="project.html">Featured</a>
+      <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Switch to dark mode">
+        <svg class="theme-icon theme-icon--moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        <svg class="theme-icon theme-icon--sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+        <span class="theme-toggle-label">Dark</span>
+      </button>
     </nav>
   </header>
 
   <main id="main">
     <section class="subpage-header page-grid" aria-labelledby="work-page-title">
-      <p class="section-label"><span>4</span> / Selected Work</p>
+      <p class="section-label"><span>4</span> &gt; Selected Work</p>
       <div class="subpage-intro">
-        <p class="eyebrow"><span class="eyebrow-line"></span> Portfolio deliverables</p>
         <h1 id="work-page-title">Work produced &amp; taking shape.</h1>
         <p class="subpage-lead">Academic projects, workshops, and ongoing builds created across my studies.</p>
       </div>
     </section>
 
     <section class="work-section page-grid section-rule" aria-labelledby="work-title">
-      <p class="section-label"><span>4.1</span> / Projects</p>
+      <p class="section-label"><span>4.1</span> &gt; Projects</p>
       <div class="work-content">
         <h2 id="work-title">My Notable Projects.</h2>
         <div class="detail-grid detail-grid--vertical">
           <article class="detail-card">
             <div class="card-meta-row"><span>Physics STPM</span></div>
             <h3>How Obstructions can Alter the Sound Perceived</h3>
-            <p>Project details and visuals will be added soon.</p>
+            <p>An experimental study observing how placing a physical obstruction at varying distances from a sound source changes perceived sound intensity (dB).</p>
+            <div class="project-gallery">
+              <figure class="project-shot">
+                <img src="asset/image/project-icons/physics_diagram.png" alt="Diagram showing speaker, wood panel obstruction at distance x, and sound meter app" loading="lazy">
+                <figcaption>Experiment Setup Diagram</figcaption>
+              </figure>
+              <figure class="project-shot">
+                <img src="asset/image/project-icons/physics%20result.png" alt="Graph of sound intensity in dB against distance between obstruction and speaker" loading="lazy">
+                <figcaption>Sound Intensity Graph</figcaption>
+              </figure>
+            </div>
           </article>
           <article class="detail-card">
             <div class="card-meta-row"><span>Green Technology</span></div>
             <h3>Wind Turbine Generator</h3>
-            <p>Project details and visuals will be added soon.</p>
+            <p>A wind-turbine generator concept designed as a practical electricity solution for less-developed areas facing high costs and limited grid infrastructure.</p>
+            <div class="project-gallery project-gallery--single">
+              <figure class="project-shot">
+                <img src="asset/image/project-icons/green%20tech%20mockup.png" alt="3D CAD mockup of the wind turbine generator prototype" loading="lazy">
+                <figcaption>Wind Turbine 3D Mockup</figcaption>
+              </figure>
+            </div>
           </article>
           <article class="detail-card">
             <div class="card-meta-row"><span>Workshop 1</span></div>
             <h3>Cafe Staff Management System</h3>
-            <p>Project details and visuals will be added soon.</p>
+            <p>A staff and admin platform replacing manual café record-keeping with modules for attendance tracking, task allocation, salary calculation, and reports.</p>
+            <div class="project-gallery">
+              <figure class="project-shot">
+                <img src="asset/image/project-icons/workshop%201%20structured%20chart.png" alt="Structure chart for the Cafe Staff Management System modules" loading="lazy">
+                <figcaption>System Structure Chart</figcaption>
+              </figure>
+              <figure class="project-shot">
+                <img src="asset/image/project-icons/workshop%201%20login%20screen.png" alt="Console login menu for the Cafe Staff Management System" loading="lazy">
+                <figcaption>Console Login Interface</figcaption>
+              </figure>
+            </div>
           </article>
           <article class="detail-card">
-            <div class="card-meta-row"><span>Data Communication and Networking</span></div>
+            <div class="card-meta-row"><span>Data Communication and Networking · Theoretical Design</span></div>
             <h3>Pullon Cyber Cafe</h3>
-            <p>Project details and visuals will be added soon.</p>
+            <p>A theoretical network design for a 24-hour, 10-PC gaming cyber café with a shared printer in Wangsa Maju, Kuala Lumpur, planned for low-latency student gaming.</p>
+            <div class="project-gallery">
+              <figure class="project-shot">
+                <img src="asset/image/project-icons/data%20communication%20topology.png" alt="Cisco Packet Tracer topology showing ISP router, Cyber Cafe router, switch, 10 PCs, Main PC, and printer" loading="lazy">
+                <figcaption>Network Topology Diagram</figcaption>
+              </figure>
+              <figure class="project-shot">
+                <img src="asset/image/project-icons/data%20communication%20configuration.png" alt="Static IP addressing and subnet configuration table for the cyber cafe network" loading="lazy">
+                <figcaption>IP Addressing &amp; Configuration</figcaption>
+              </figure>
+            </div>
           </article>
           <article class="detail-card">
             <div class="card-meta-row"><span>Student Research Assistant</span></div>
             <h3>Bengkel dan Cabaran Inspirasi Inovasi Pintar</h3>
-            <p>Project details and visuals will be added soon.</p>
+            <p>Taught primary and secondary school students Micro:bit and Arduino microcontrollers at the district level.</p>
+            <div class="project-gallery">
+              <figure class="project-shot project-shot--photo">
+                <img src="asset/image/project-icons/SRA%20teaching%202.jpg" alt="Guiding students through Arduino IDE installation and setup" loading="lazy">
+                <figcaption>Arduino IDE Setup Session</figcaption>
+              </figure>
+              <figure class="project-shot project-shot--photo">
+                <img src="asset/image/project-icons/SRA%20teaching.jpg" alt="Teaching Arduino microcontrollers to school students at the district-level workshop" loading="lazy">
+                <figcaption>Arduino Teaching Session</figcaption>
+              </figure>
+            </div>
           </article>
         </div>
       </div>
     </section>
 
     <section class="subpage-section page-grid section-rule" aria-labelledby="ongoing-title">
-      <p class="section-label"><span>4.2</span> / Ongoing</p>
+      <p class="section-label"><span>4.2</span> &gt; Ongoing</p>
       <div>
         <h2 id="ongoing-title">Currently in progress.</h2>
         <div class="detail-grid detail-grid--vertical">
           <article class="detail-card">
             <div class="card-meta-row"><span>Workshop 2 · Ongoing</span></div>
             <h3>UTrackEDU</h3>
-            <p>Currently in progress — project details and visuals will be added here.</p>
+            <p>A website designed to help train final-year students to get ready for their industrial internship through readiness assessments and progress tracking.</p>
+            <div class="project-gallery">
+              <figure class="project-shot">
+                <img src="asset/image/project-icons/utrackedu_login.png" alt="UTrackEdu sign-in screen for the Internship Readiness Tracking Platform" loading="lazy">
+                <figcaption>Sign-In Screen</figcaption>
+              </figure>
+              <figure class="project-shot">
+                <img src="asset/image/project-icons/utrackedu_student_dashboard.png" alt="UTrackEdu Student Dashboard showing Communication, Leadership, and Teamwork readiness assessments" loading="lazy">
+                <figcaption>Student Dashboard</figcaption>
+              </figure>
+            </div>
           </article>
         </div>
       </div>

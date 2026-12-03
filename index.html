@@ -4,11 +4,16 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#F0F0F0">
-  <meta name="description" content="The portfolio of Faiz Fitri — a degree student, thoughtful teammate, and emerging professional.">
-  <title>Faiz Fitri — Portfolio</title>
+  <script>try{if(localStorage.getItem("theme")==="dark")document.documentElement.dataset.theme="dark";}catch(e){}</script>
+  <meta name="description" content="The portfolio of Faiz Fitri, a degree student, thoughtful teammate, and emerging professional.">
+  <title>Faiz Fitri | Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" sizes="16x16" href="asset/image/web/icons8-dressed-fish-windows-11-filled-16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="asset/image/web/icons8-dressed-fish-windows-11-filled-32.png">
+  <link rel="icon" type="image/png" sizes="96x96" href="asset/image/web/icons8-dressed-fish-windows-11-filled-96.png">
+  <link rel="apple-touch-icon" sizes="96x96" href="asset/image/web/icons8-dressed-fish-windows-11-filled-96.png">
   <link rel="stylesheet" href="asset/css/style.css">
   <script src="asset/javascript/main.js" defer></script>
 </head>
@@ -22,18 +27,23 @@
     </button>
     <nav class="site-nav" id="site-nav" aria-label="Main navigation">
       <a href="index.html" aria-current="page">Home</a>
-      <a href="about.html">About &amp; Contact</a>
+      <a href="about.html">Contact</a>
       <a href="academic.html">Academic</a>
       <a href="qualities.html">Qualities</a>
       <a href="work.html">Work</a>
       <a href="project.html">Featured</a>
+      <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Switch to dark mode">
+        <svg class="theme-icon theme-icon--moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        <svg class="theme-icon theme-icon--sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+        <span class="theme-toggle-label">Dark</span>
+      </button>
     </nav>
   </header>
 
   <main id="main">
     <section class="hero page-grid" aria-labelledby="hero-title">
       <div class="hero-copy">
-        <p class="eyebrow"><span class="eyebrow-line"></span> A personal portfolio</p>
+        <p class="eyebrow">A personal portfolio</p>
         <h1 id="hero-title">Hello, I’m<br><span>Faiz Fitri.</span></h1>
         <p class="hero-intro">A Bachelor of CS (Software Development) student at UTeM with a steady curiosity, a collaborative spirit, and a belief in growing through the work.</p>
         <a class="text-link" href="#explore">Explore portfolio <span aria-hidden="true">↓</span></a>
@@ -52,34 +62,29 @@
         </div>
         <div class="overview-grid">
           <a class="overview-card" href="about.html">
-            <div class="card-meta-row"><span>1</span><span>Profile &amp; Contact</span></div>
             <h3>Personal &amp; Contact Details</h3>
             <p>Personal background, student details, and direct links to Email, LinkedIn, and GitHub.</p>
             <span class="card-link-label">Open page <span aria-hidden="true">→</span></span>
           </a>
           <a class="overview-card" href="academic.html">
-            <div class="card-meta-row"><span>2</span><span>Education</span></div>
             <h3>Academic History</h3>
             <p>Key educational milestones from SMK Kampung Dangar and SMK Kubang Bemban (STPM) to my Bachelor of CS (Software Development) at UTeM.</p>
             <span class="card-link-label">Open page <span aria-hidden="true">→</span></span>
           </a>
           <a class="overview-card" href="qualities.html">
-            <div class="card-meta-row"><span>3</span><span>Strengths</span></div>
             <h3>Personal Qualities</h3>
             <p>Leadership, teamwork, communication, and the languages and software tools I work with.</p>
             <span class="card-link-label">Open page <span aria-hidden="true">→</span></span>
           </a>
           <a class="overview-card" href="work.html">
-            <div class="card-meta-row"><span>4</span><span>Portfolio</span></div>
             <h3>Work Produced</h3>
             <p>Projects, web builds, and coursework created along my academic journey.</p>
             <span class="card-link-label">Open page <span aria-hidden="true">→</span></span>
           </a>
           <a class="overview-card overview-card--wide" href="project.html">
-            <div class="card-meta-row"><span>5</span><span>Case Study</span></div>
-            <h3>Featured Project: Personal Portfolio Website</h3>
-            <p>A closer look at the HCI principles, colour system, typography, and GitHub Pages workflow behind this site.</p>
-            <span class="card-link-label">Read case study <span aria-hidden="true">→</span></span>
+            <h3>Featured Project: Bengkel dan Cabaran Inspirasi Inovasi Pintar</h3>
+            <p>Teaching Micro:bit and Arduino to school students at the district level and facilitating at the state level as an SRA.</p>
+            <span class="card-link-label">Open page <span aria-hidden="true">→</span></span>
           </a>
         </div>
       </div>

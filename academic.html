@@ -4,11 +4,16 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#F0F0F0">
-  <meta name="description" content="Academic history of Faiz Fitri — SMK Kampung Dangar, SMK Kubang Bemban (STPM), and UTeM.">
-  <title>Academic History — Faiz Fitri</title>
+  <script>try{if(localStorage.getItem("theme")==="dark")document.documentElement.dataset.theme="dark";}catch(e){}</script>
+  <meta name="description" content="Academic history of Faiz Fitri: SMK Kampung Dangar, SMK Kubang Bemban (STPM), and UTeM.">
+  <title>Academic History | Faiz Fitri</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" sizes="16x16" href="asset/image/web/icons8-dressed-fish-windows-11-filled-16.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="asset/image/web/icons8-dressed-fish-windows-11-filled-32.png">
+  <link rel="icon" type="image/png" sizes="96x96" href="asset/image/web/icons8-dressed-fish-windows-11-filled-96.png">
+  <link rel="apple-touch-icon" sizes="96x96" href="asset/image/web/icons8-dressed-fish-windows-11-filled-96.png">
   <link rel="stylesheet" href="asset/css/style.css">
   <script src="asset/javascript/main.js" defer></script>
 </head>
@@ -22,26 +27,31 @@
     </button>
     <nav class="site-nav" id="site-nav" aria-label="Main navigation">
       <a href="index.html">Home</a>
-      <a href="about.html">About &amp; Contact</a>
+      <a href="about.html">Contact</a>
       <a href="academic.html" aria-current="page">Academic</a>
       <a href="qualities.html">Qualities</a>
       <a href="work.html">Work</a>
       <a href="project.html">Featured</a>
+      <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Switch to dark mode">
+        <svg class="theme-icon theme-icon--moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        <svg class="theme-icon theme-icon--sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+        <span class="theme-toggle-label">Dark</span>
+      </button>
     </nav>
   </header>
 
   <main id="main">
     <section class="subpage-header page-grid" aria-labelledby="academic-page-title">
-      <p class="section-label"><span>2</span> / Academic</p>
+      <p class="section-label"><span>2</span> &gt; Academic</p>
       <div class="subpage-intro">
-        <p class="eyebrow"><span class="eyebrow-line"></span> Education timeline</p>
+        <p class="eyebrow">Education timeline</p>
         <h1 id="academic-page-title">Academic history.</h1>
-        <p class="subpage-lead">Each chapter has given me something new to carry forward—from secondary school foundations to my current degree studies.</p>
+        <p class="subpage-lead">Each chapter has given me something new to carry forward, from secondary school foundations to my current degree studies.</p>
       </div>
     </section>
 
     <section class="background-section page-grid section-rule" aria-labelledby="background-title">
-      <p class="section-label"><span>2.1</span> / Progression</p>
+      <p class="section-label"><span>2.1</span> &gt; Progression</p>
       <div class="background-content">
         <div class="section-heading">
           <h2 id="background-title">A few steps<br>along the way.</h2>
@@ -50,36 +60,42 @@
         <ol class="timeline">
           <li class="timeline-item">
             <div class="timeline-card-top">
-              <span class="timeline-number">1</span>
               <span class="timeline-date">Secondary</span>
             </div>
             <h3>SPM</h3>
-            <p>SMK Kampung Dangar · 4A</p>
+            <div class="timeline-school">
+              <img class="tool-icon" src="asset/image/icons/Logo_SMK_KAMPUNG_DANGAR.png" alt="SMK Kampung Dangar logo" loading="lazy">
+              <p>SMK Kampung Dangar · 4A</p>
+            </div>
           </li>
           <li class="timeline-arrow" aria-hidden="true">→</li>
           <li class="timeline-item">
             <div class="timeline-card-top">
-              <span class="timeline-number">2</span>
               <span class="timeline-date">Pre-university</span>
             </div>
             <h3>STPM</h3>
-            <p>SMK Kubang Bemban · CGPA 3.50</p>
+            <div class="timeline-school">
+              <img class="tool-icon" src="asset/image/icons/sekolah-menengah-kebangsaaan-kubang-bemban-logo-png_seeklogo-494371.png" alt="SMK Kubang Bemban logo" loading="lazy">
+              <p>SMK Kubang Bemban · CGPA 3.50</p>
+            </div>
           </li>
           <li class="timeline-arrow" aria-hidden="true">→</li>
           <li class="timeline-item">
             <div class="timeline-card-top">
-              <span class="timeline-number">3</span>
               <span class="timeline-date">In progress</span>
             </div>
             <h3>Bachelor of CS (Software Development)</h3>
-            <p>UTeM · Currently pursuing</p>
+            <div class="timeline-school">
+              <img class="tool-icon" src="asset/image/icons/LogoUTeM.webp" alt="UTeM logo" loading="lazy">
+              <p>UTeM · Currently pursuing</p>
+            </div>
           </li>
         </ol>
       </div>
     </section>
 
     <section class="subpage-section page-grid section-rule" aria-labelledby="academic-details-title">
-      <p class="section-label"><span>2.2</span> / Highlights</p>
+      <p class="section-label"><span>2.2</span> &gt; Highlights</p>
       <div>
         <div class="section-heading">
           <h2 id="academic-details-title">What each chapter<br>built.</h2>
@@ -87,18 +103,27 @@
         </div>
         <div class="detail-grid detail-grid--vertical">
           <article class="detail-card">
-            <div class="card-meta-row"><span>1 · Secondary</span><span>SMK Kampung Dangar</span></div>
-            <h3>SPM (4A)</h3>
+            <div class="card-meta-row"><span>Secondary</span><span>SMK Kampung Dangar</span></div>
+            <div class="tool-card-header">
+              <img class="tool-icon" src="asset/image/icons/Logo_SMK_KAMPUNG_DANGAR.png" alt="SMK Kampung Dangar logo" loading="lazy">
+              <h3>SPM (4A)</h3>
+            </div>
             <p>Built core academic study habits, time management, and foundational teamwork skills through school projects and group activities.</p>
           </article>
           <article class="detail-card">
-            <div class="card-meta-row"><span>2 · Pre-university</span><span>SMK Kubang Bemban</span></div>
-            <h3>STPM (CGPA · 3.50)</h3>
+            <div class="card-meta-row"><span>Pre-university</span><span>SMK Kubang Bemban</span></div>
+            <div class="tool-card-header">
+              <img class="tool-icon" src="asset/image/icons/sekolah-menengah-kebangsaaan-kubang-bemban-logo-png_seeklogo-494371.png" alt="SMK Kubang Bemban logo" loading="lazy">
+              <h3>STPM (CGPA · 3.50)</h3>
+            </div>
             <p>Strengthened independent research, structured writing, and steady exam discipline while preparing for university-level coursework.</p>
           </article>
           <article class="detail-card">
-            <div class="card-meta-row"><span>3 · In progress</span><span>Universiti Teknikal Malaysia Melaka (UTeM)</span></div>
-            <h3>Bachelor of Computer Science (Software Development) with Honours</h3>
+            <div class="card-meta-row"><span>In progress</span><span>Universiti Teknikal Malaysia Melaka (UTeM)</span></div>
+            <div class="tool-card-header">
+              <img class="tool-icon" src="asset/image/icons/LogoUTeM.webp" alt="UTeM logo" loading="lazy">
+              <h3>Bachelor of Computer Science (Software Development) with Honours</h3>
+            </div>
             <p>Applying analytical and technical skills to human-computer interaction, web development, and collaborative university coursework.</p>
           </article>
         </div>
@@ -107,7 +132,7 @@
 
     <nav class="page-pagination page-grid" aria-label="Page navigation">
       <div class="page-pagination-inner">
-        <a class="page-nav-pill" href="about.html"><span aria-hidden="true">←</span> Previous: About &amp; Contact</a>
+        <a class="page-nav-pill" href="about.html"><span aria-hidden="true">←</span> Previous: Contact</a>
         <a class="page-nav-pill page-nav-pill--next" href="qualities.html">Next: Personal Qualities <span aria-hidden="true">→</span></a>
       </div>
     </nav>
